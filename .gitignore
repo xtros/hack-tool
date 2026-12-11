@@ -9,3 +9,6 @@ build/
 local.properties
 
 .DS_Store
+
+# Node.js dependencies
+node_modules/
